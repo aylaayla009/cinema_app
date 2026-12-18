@@ -1,0 +1,12 @@
+{
+  "editor.inlayHints.enabled": "off",
+  "editor.quickSuggestions": {
+    "comments": "off",
+    "strings": "off",
+    "other": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.parameterHints.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "dotnet.defaultSolution": "CinemaApp.slnx"
+}
